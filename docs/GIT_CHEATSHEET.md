@@ -2,7 +2,7 @@
 
 ## Conventional Commits TL;DR
  
-Afin de garder un espace de travail partagé propre et facile à débugger, je propose que nous suivions la convention des Conventional Commits. C'est une façon simple d'écrire nos messages de commit, selon cette structure :
+Afin de garder un espace de travail partagé propre et facile à débugger, je propose que nous suivions la convention des [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). C'est une façon simple d'écrire nos messages de commit, selon cette structure :
  
 ```bash
 <type>[scope optionnel]: <description>
