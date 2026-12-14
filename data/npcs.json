@@ -8,17 +8,18 @@
 		"quest_giver": false,
 		"merchant": false,
 		"enemy": false,
-		"equipment": [
-		  "Iron sword",
-		  "Iron armor"
-		],
+		"equipment": {
+		  "right_hand": "Iron sword",
+		  "torso": "Iron armor"
+		},
+		"inventory": null,
 		"attacks": [
 		  "Sword hit"
 		],
 		"quests": null,
 		"stats": {
-		  "level": 5,
-		  "experience": 5000,
+		  "level": 1,
+		  "experience": 1000,
 		  "hp": 20,
 		  "mana": 0,
 		  "strength": 20,
@@ -38,17 +39,18 @@
 		"quest_giver": false,
 		"merchant": true,
 		"enemy": false,
-		"equipment": [
-		  "Iron armor",
-		  "Life potion"
-		],
+		"equipment": null,
+		"inventory": {
+		  "Iron armor": 10,
+		  "Life potion": 100
+		},
 		"attacks": [
 		  "Slap"
 		],
 		"quests": null,
 		"stats": {
-		  "level": 2,
-		  "experience": 2000,
+		  "level": 1,
+		  "experience": 500,
 		  "hp": 10,
 		  "mana": 0,
 		  "strength": 5,
@@ -69,6 +71,7 @@
 		"merchant": false,
 		"enemy": false,
 		"equipment": null,
+		"inventory": null,
 		"attacks": [
 		  "Slap"
 		],
@@ -77,7 +80,7 @@
 		},
 		"stats": {
 		  "level": 1,
-		  "experience": 1000,
+		  "experience": 800,
 		  "hp": 50,
 		  "mana": 0,
 		  "strength": 2,
@@ -95,13 +98,14 @@
 		"merchant": false,
 		"enemy": true,
 		"equipment": null,
+		"inventory": null,
 		"attacks": [
 		  "Bite"
 		],
 		"quests": null,
 		"stats": {
 		  "level": 1,
-		  "experience": 1000,
+		  "experience": 500,
 		  "hp": 5,
 		  "mana": 0,
 		  "strength": 10,

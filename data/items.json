@@ -1,31 +1,37 @@
 {
-  "Iron sword": {
+  "iron_sword": {
+  	"name": "Iron sword",
     "description": "An iron sword.",
     "obtainable": true,
     "quest_item": false,
     "consumable": false,
     "stats_boost":{
       "strength": 5
-    }
+    },
+    "price": 10
   },
 
-  "Iron armor": {
+  "iron_armor": {
+  	"name": "Iron armor",
     "description": "An iron armor.",
     "obtainable": true,
     "quest_item": false,
     "consumable": false,
     "stats_boost":{
       "hp": 10
-    }
+    },
+    "price": 20
   },
 
-  "Life potion": {
+  "life_potion": {
+  	"name": "Life potion",
     "description": "Heals 10 hp.",
     "obtainable": true,
     "quest_item": false,
     "consumable": true,
     "stats_boost":{
       "hp": 10
-    }
+    },
+    "price": 2
   }
 }

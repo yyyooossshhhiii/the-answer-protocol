@@ -2,7 +2,7 @@
 	"Kill wolves": {
 		"description": "Kill ten wolves",
 		"start_dialogue": [
-		  "Go kill ten wolves in the dangerous forest.",
+		  "Go kill ten wolves in the dangerous forest."
 		],
 		"in_progress_dialogue": [
 		  "Did you kill the wolves ?"

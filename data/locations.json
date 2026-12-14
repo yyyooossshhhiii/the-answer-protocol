@@ -3,7 +3,7 @@
 	  "description": "A bustling square with cobblestone paths.",
 	  "hidden": false,
 	  "npcs": {
-		"Village guard": 4,
+		"Village guard": 1,
 		"Ragazog the ugly": 1
 	  },
 	  "players": null,
@@ -18,7 +18,7 @@
 	  "description": "A dangerous forest.",
 	  "hidden": false,
 	  "npcs": {
-		"Wolf": 10
+		"Wolf": 1
 	  },
 	  "players": null,
 	  "items": [
