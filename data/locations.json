@@ -1,0 +1,44 @@
+{
+	"Village Square": {
+	  "description": "A bustling square with cobblestone paths.",
+	  "hidden": false,
+	  "npcs": {
+		"Village guard": 4,
+		"Ragazog the ugly": 1
+	  },
+	  "players": null,
+	  "items": null,
+	  "exits": {
+		"north": "Dangerous forest",
+		"east": "shop"
+	  }
+	},
+
+	"Dangerous forest": {
+	  "description": "A dangerous forest.",
+	  "hidden": false,
+	  "npcs": {
+		"Wolf": 10
+	  },
+	  "players": null,
+	  "items": [
+		"Iron sword"
+	  ],
+	  "exits": {
+		"south": "start"
+	  }
+	},
+
+	"Store": {
+	  "description": "Shelves lined with various goods and supplies.",
+	  "hidden": false,
+	  "npcs": {
+		"Shop keeper": 1
+	  },
+	  "players": null,
+	  "items": null,
+	  "exits": {
+		"west": "start"
+	  }
+	}
+}

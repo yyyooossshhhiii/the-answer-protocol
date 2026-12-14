@@ -1,0 +1,20 @@
+{
+	"Kill wolves": {
+		"description": "Kill ten wolves",
+		"start_dialogue": [
+		  "Go kill ten wolves in the dangerous forest.",
+		],
+		"in_progress_dialogue": [
+		  "Did you kill the wolves ?"
+		],
+		"completed_dialogue": [
+		  "You killed them ! Bravo ! Here is 5000 exp."
+		],
+		"items_reward": {
+			"Life Potion": 1
+		},
+		"stats_reward": {
+			"experience": 5000
+		}
+	}
+}

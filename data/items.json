@@ -1,0 +1,31 @@
+{
+  "Iron sword": {
+    "description": "An iron sword.",
+    "obtainable": true,
+    "quest_item": false,
+    "consumable": false,
+    "stats_boost":{
+      "strength": 5
+    }
+  },
+
+  "Iron armor": {
+    "description": "An iron armor.",
+    "obtainable": true,
+    "quest_item": false,
+    "consumable": false,
+    "stats_boost":{
+      "hp": 10
+    }
+  },
+
+  "Life potion": {
+    "description": "Heals 10 hp.",
+    "obtainable": true,
+    "quest_item": false,
+    "consumable": true,
+    "stats_boost":{
+      "hp": 10
+    }
+  }
+}

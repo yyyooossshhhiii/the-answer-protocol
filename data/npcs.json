@@ -1,0 +1,114 @@
+{
+	"Village Guard": {
+		"description": "A stern-looking guard watching over the square.",
+		"dialogue": [
+		  "Stay safe, traveler.",
+		  "The roads can be dangerous."
+		],
+		"quest_giver": false,
+		"merchant": false,
+		"enemy": false,
+		"equipment": [
+		  "Iron sword",
+		  "Iron armor"
+		],
+		"attacks": [
+		  "Sword hit"
+		],
+		"quests": null,
+		"stats": {
+		  "level": 5,
+		  "experience": 5000,
+		  "hp": 20,
+		  "mana": 0,
+		  "strength": 20,
+		  "intelligence": 0,
+		  "agility": 15,
+		  "speed": 10,
+		  "luck": 5
+		}
+	},
+
+	"Shop Keeper": {
+		"description": "A friendly merchant eager to trade.",
+		"dialogue": [
+		  "Welcome to my shop!",
+		  "What can I get for you today?"
+		],
+		"quest_giver": false,
+		"merchant": true,
+		"enemy": false,
+		"equipment": [
+		  "Iron armor",
+		  "Life potion"
+		],
+		"attacks": [
+		  "Slap"
+		],
+		"quests": null,
+		"stats": {
+		  "level": 2,
+		  "experience": 2000,
+		  "hp": 10,
+		  "mana": 0,
+		  "strength": 5,
+		  "intelligence": 20,
+		  "agility": 10,
+		  "speed": 15,
+		  "luck": 10
+		}
+	},
+
+	"Ragazog the ugly": {
+		"description": "An ugly bro with a quest mark on its head.",
+		"dialogue": [
+		  "Bro you want a quest ?",
+		  "Go kill ten wolves"
+		],
+		"quest_giver": true,
+		"merchant": false,
+		"enemy": false,
+		"equipment": null,
+		"attacks": [
+		  "Slap"
+		],
+		"quests": {
+		  "kill wolves": 10
+		},
+		"stats": {
+		  "level": 1,
+		  "experience": 1000,
+		  "hp": 50,
+		  "mana": 0,
+		  "strength": 2,
+		  "intelligence": 2,
+		  "agility": 1,
+		  "speed": 1,
+		  "luck": 100
+		}
+	},
+
+	"Wolf": {
+		"description": "A wolf",
+		"dialogue": null,
+		"quest_giver": false,
+		"merchant": false,
+		"enemy": true,
+		"equipment": null,
+		"attacks": [
+		  "Bite"
+		],
+		"quests": null,
+		"stats": {
+		  "level": 1,
+		  "experience": 1000,
+		  "hp": 5,
+		  "mana": 0,
+		  "strength": 10,
+		  "intelligence": 1,
+		  "agility": 10,
+		  "speed": 10,
+		  "luck": 10
+		}
+	}
+}
