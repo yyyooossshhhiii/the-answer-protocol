@@ -1,44 +1,47 @@
 {
-	"Village Square": {
+	"village_square": {
+    "name": "Village Square",  
 	  "description": "A bustling square with cobblestone paths.",
 	  "hidden": false,
-	  "npcs": {
-		"Village guard": 1,
-		"Ragazog the ugly": 1
-	  },
-	  "players": null,
-	  "items": null,
+	  "npcs":[
+		  "village_guard",
+		  "ragazog_the_ugly"
+	  ],
+	  "players": [],
+	  "items": {},
 	  "exits": {
-		"north": "Dangerous forest",
-		"east": "shop"
+		  "north": "dangerous_forest",
+		  "east": "shop"
 	  }
 	},
 
-	"Dangerous forest": {
+	"dangerous_forest": {
+    "name": "Dangerous Forest",
 	  "description": "A dangerous forest.",
 	  "hidden": false,
-	  "npcs": {
-		"Wolf": 1
-	  },
-	  "players": null,
-	  "items": [
-		"Iron sword"
+	  "npcs": [
+		  "wolf"
 	  ],
+	  "players": [],
+	  "items": {
+		  "iron_sword": 1
+	  },
 	  "exits": {
-		"south": "start"
+		  "south": "village_square"
 	  }
 	},
 
-	"Store": {
+	"shop": {
+    "name": "Shop",
 	  "description": "Shelves lined with various goods and supplies.",
 	  "hidden": false,
-	  "npcs": {
-		"Shop keeper": 1
-	  },
-	  "players": null,
-	  "items": null,
+	  "npcs": [
+		  "shop_keeper"
+	  ],
+	  "players": [],
+	  "items": {},
 	  "exits": {
-		"west": "start"
+		  "west": "village_square"
 	  }
 	}
 }

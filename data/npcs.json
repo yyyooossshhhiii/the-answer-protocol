@@ -1,5 +1,6 @@
 {
-	"Village Guard": {
+	"village_guard": {
+        "name": "Village Guard",
 		"description": "A stern-looking guard watching over the square.",
 		"dialogue": [
 		  "Stay safe, traveler.",
@@ -9,14 +10,14 @@
 		"merchant": false,
 		"enemy": false,
 		"equipment": {
-		  "right_hand": "Iron sword",
-		  "torso": "Iron armor"
+		  "right_hand": "iron_sword",
+		  "torso": "iron_armor"
 		},
-		"inventory": null,
+		"inventory": {},
 		"attacks": [
-		  "Sword hit"
+		  "sword_hit"
 		],
-		"quests": null,
+		"quests": [],
 		"stats": {
 		  "level": 1,
 		  "experience": 1000,
@@ -27,10 +28,12 @@
 		  "agility": 15,
 		  "speed": 10,
 		  "luck": 5
-		}
+		},
+        "in_fight": false
 	},
 
-	"Shop Keeper": {
+	"shop_keeper": {
+        "name": "Shop Keeper",
 		"description": "A friendly merchant eager to trade.",
 		"dialogue": [
 		  "Welcome to my shop!",
@@ -39,15 +42,15 @@
 		"quest_giver": false,
 		"merchant": true,
 		"enemy": false,
-		"equipment": null,
+		"equipment": {},
 		"inventory": {
-		  "Iron armor": 10,
-		  "Life potion": 100
+		  "iron_armor": 10,
+		  "life_potion": 100
 		},
 		"attacks": [
-		  "Slap"
+		  "slap"
 		],
-		"quests": null,
+		"quests": [],
 		"stats": {
 		  "level": 1,
 		  "experience": 500,
@@ -58,10 +61,12 @@
 		  "agility": 10,
 		  "speed": 15,
 		  "luck": 10
-		}
+		},
+        "in_fight": false
 	},
 
-	"Ragazog the ugly": {
+	"ragazog_the_ugly": {
+        "name": "Ragazog the Ugly",
 		"description": "An ugly bro with a quest mark on its head.",
 		"dialogue": [
 		  "Bro you want a quest ?",
@@ -70,14 +75,14 @@
 		"quest_giver": true,
 		"merchant": false,
 		"enemy": false,
-		"equipment": null,
-		"inventory": null,
+		"equipment": {},
+		"inventory": {},
 		"attacks": [
-		  "Slap"
+		  "slap"
 		],
-		"quests": {
-		  "kill wolves": 10
-		},
+		"quests": [
+		  "kill_wolves"
+		],
 		"stats": {
 		  "level": 1,
 		  "experience": 800,
@@ -88,21 +93,23 @@
 		  "agility": 1,
 		  "speed": 1,
 		  "luck": 100
-		}
+		},
+        "in_fight": false
 	},
 
-	"Wolf": {
+	"wolf": {
+        "name": "Wolf",
 		"description": "A wolf",
-		"dialogue": null,
+		"dialogue": [],
 		"quest_giver": false,
 		"merchant": false,
 		"enemy": true,
-		"equipment": null,
-		"inventory": null,
+		"equipment": {},
+		"inventory": {},
 		"attacks": [
-		  "Bite"
+		  "bite"
 		],
-		"quests": null,
+		"quests": [],
 		"stats": {
 		  "level": 1,
 		  "experience": 500,
@@ -113,6 +120,7 @@
 		  "agility": 10,
 		  "speed": 10,
 		  "luck": 10
-		}
+		},
+        "in_fight": false
 	}
 }

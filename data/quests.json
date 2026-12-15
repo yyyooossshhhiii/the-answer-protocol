@@ -1,17 +1,13 @@
 {
-	"Kill wolves": {
+	"kill_wolves": {
+        "name": "Kill Wolves",
 		"description": "Kill ten wolves",
-		"start_dialogue": [
-		  "Go kill ten wolves in the dangerous forest."
-		],
-		"in_progress_dialogue": [
-		  "Did you kill the wolves ?"
-		],
-		"completed_dialogue": [
-		  "You killed them ! Bravo ! Here is 5000 exp."
-		],
+        "min_level": 1,
+		"start_dialogue": "Go kill ten wolves in the dangerous forest.",
+		"in_progress_dialogue": "Did you kill the wolves ?",
+		"completed_dialogue": "You killed them ! Bravo ! Here is 5000 exp.",
 		"items_reward": {
-			"Life Potion": 1
+			"life_potion": 1
 		},
 		"stats_reward": {
 			"experience": 5000

@@ -1,15 +1,18 @@
 {
-	"Sword Hit": {
+	"sword_hit": {
+        "name": "Sword Hit",
 		"description": "A slash with your sword",
 		"damages": 3
 	},
 
-	"Slap": {
+	"slap": {
+        "name": "Slap",
 		"description": "A slap bare handed",
 		"damages": 1
 	},
 
-	"Bite": {
+	"bite": {
+        "name": "Bite",
 		"description": "Biting like a wolf !",
 		"damages": 2
 	}
