@@ -17,6 +17,7 @@ pub struct ItemStats {
     pub luck: i32
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Stats {
 	pub level: u32,
 	pub experience: u32,
@@ -29,6 +30,7 @@ pub struct Stats {
     pub luck: i32
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Equipment {
 	pub head: Option<String>,
 	pub torso: Option<String>,
@@ -38,14 +40,19 @@ pub struct Equipment {
 	pub feet: Option<String>
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Player {
 	pub name: String,
     pub equipment: Vec<Item>,
     pub attacks: Vec<Attack>,
-    pub quests: Vec<Quest>,
+    pub current_quests: Vec<Quest>,
+    pub past_quests: Vec<Quest>,
+    pub location: Location,
+    pub in_fight: bool,
     pub stats: Stats
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Item {
     pub name: String,
     pub description: String,
@@ -56,18 +63,26 @@ pub struct Item {
     pub price: u32
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Quest {			//Trouver un bon moyen de les implémenter
 	pub name: String,
 	pub description: String,
-	pub min_level: u32
+	pub min_level: u32,
+    pub start_dialogue: String,
+    pub in_progress_dialogue: String,
+    pub completed_dialogue: String,
+    pub items_reward: Dic<u32>,
+    pub stats_reward: ItemStats
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Attack {			//Sophistiquer l'implémentation
 	pub name: String,
 	pub description: String,
 	pub damages: u32
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Npc {
     pub name: String,
     pub description: String,
@@ -76,29 +91,32 @@ pub struct Npc {
 	pub merchant: bool,
 	pub enemy: bool, 
     pub equipment: Equipment,
-    pub inventory: Vec<Item>,
-    pub attacks: Vec<Attack>,
-    pub quests: Vec<Quest>,
-    pub stats: Stats
+    pub inventory: Dic<u32>,
+    pub attacks: Vec<String>,
+    pub quests: Vec<String>,
+    pub stats: Stats,
+    pub in_fight: bool
 }
 
+#[derive(Debug, Deserialize)]
 pub struct Location {
     pub name: String,
     pub description: String,
     pub hidden: bool,
-    pub npcs: Vec<Npc>,
-    pub items: Vec<Item>,
-    pub exits: Vec<Location>
+    pub npcs: Vec<String>,
+    pub players: Vec<String>,
+    pub items: Dic<u32>,
+    pub exits: Dic<String>
 }
 
 #[derive(Default)]
 pub struct World {
     pub items: Dic<Item>,
     pub attacks: Dic<Attack>,
-    pub quests: Dic<Quest>, //A remplacer par Vec<Quest>
+    pub quests: Dic<Quest>,
     pub npcs: Dic<Npc>,
     pub locations: Dic<Location>,
-    pub players: Dic<Player> //A remplacer par Vec<Player>
+    pub players: Dic<Player>
 }
 
 // Implémenter quêtes (dans Npc ?)
