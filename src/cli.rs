@@ -2,7 +2,6 @@ fn look(input: Vec<&str>) -> Result<&str, &str> {
     if input.len() != 1 {
         return Err("Invalid input");
     }
-    println!("OK");
     Ok("You look at the room") //Parser la description de la room dans le json et la renvoyer
     // Ne doit jamais rater sauf mauvais input
 }
@@ -17,7 +16,7 @@ fn connect(input: Vec<&str>) -> Result<&str, &str> {
     // Nom déjà utilisé -> return Err("ERR 201 NAME_IN_USE"). voir partie 8.2 du document RFC pour clarifier si on doit renvoyer le code d'erreur ou sa description
     // Empêcher toutes les commandes tant que connect n'a pas été fait
 
-    println!("{} is connected", input[1]); //Envoyer ça à tous les joueurs plutôt que juste le print
+    println!("{} is connected", input[1]); //Envoyer ça à tous les joueurs plutôt que de le print
     Ok("Ok connected")
 }
 
